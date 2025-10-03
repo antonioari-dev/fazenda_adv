@@ -1,0 +1,154 @@
+[gd_scene load_steps=18 format=3 uid="uid://cx2eob3nnwdo8"]
+
+[ext_resource type="Texture2D" uid="uid://cvltay5y67ari" path="res://bird_1_red.png" id="1_ffaks"]
+[ext_resource type="Script" path="res://passaro.gd" id="1_gl1jk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwq4r"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 224, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_87gmt"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 160, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6t40l"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 192, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l4rmw"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlds1"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ao3wm"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88ar1"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27msg"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3q6gq"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_74576"]
+atlas = ExtResource("1_ffaks")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e5f58"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwq4r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_87gmt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6t40l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l4rmw")
+}],
+"loop": true,
+"name": &"passaro_p",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlds1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ao3wm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88ar1")
+}],
+"loop": true,
+"name": &"voando_L",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27msg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3q6gq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_74576")
+}],
+"loop": true,
+"name": &"voando_R",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a2c1p"]
+size = Vector2(13, 13)
+
+[sub_resource type="Animation" id="Animation_7air6"]
+resource_name = "passaro"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.1, 4.93333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, -3), Vector2(132, -26)]
+}
+
+[sub_resource type="Animation" id="Animation_hvxqt"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fjwuu"]
+_data = {
+"RESET": SubResource("Animation_hvxqt"),
+"passaro": SubResource("Animation_7air6")
+}
+
+[node name="passaro" type="Area2D"]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_gl1jk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 2
+sprite_frames = SubResource("SpriteFrames_e5f58")
+animation = &"voando_R"
+autoplay = "passaro_p"
+frame_progress = 0.268193
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_a2c1p")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_fjwuu")
+}
+autoplay = "passaro"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

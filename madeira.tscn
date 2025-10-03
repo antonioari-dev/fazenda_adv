@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://bpdkbajlxok3f"]
+
+[ext_resource type="Script" path="res://madeira.gd" id="1_fi06i"]
+[ext_resource type="Texture2D" uid="uid://bbjrs8s1fgot6" path="res://Tiny Wonder RPG Icons Pack FREE/free preview.png" id="1_o7l0q"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aop4j"]
+radius = 7.54812
+
+[node name="madeira" type="Area2D"]
+script = ExtResource("1_fi06i")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_o7l0q")
+hframes = 5
+vframes = 4
+frame = 11
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_aop4j")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

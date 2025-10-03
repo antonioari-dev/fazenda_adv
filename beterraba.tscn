@@ -1,0 +1,65 @@
+[gd_scene load_steps=10 format=3 uid="uid://dpbns454scs10"]
+
+[ext_resource type="Texture2D" uid="uid://c4ts8ruijqrru" path="res://Crop_Spritesheet.png" id="1_egh1g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hif2a"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_evfbq"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(80, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyv2s"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(64, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1ivd"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(48, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4ehg"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(32, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_07lpl"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(16, 0, 16, 17)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhbwk"]
+atlas = ExtResource("1_egh1g")
+region = Rect2(0, 0, 16, 17)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nq2f2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_evfbq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyv2s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1ivd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p4ehg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_07lpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhbwk")
+}],
+"loop": true,
+"name": &"beterraba",
+"speed": 2.0
+}]
+
+[node name="Beterraba" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_hif2a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_nq2f2")
+animation = &"beterraba"
+frame_progress = 0.747257

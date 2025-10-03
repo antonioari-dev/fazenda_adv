@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://cm38wsui32gpk"]
+
+[ext_resource type="Texture2D" uid="uid://bbjrs8s1fgot6" path="res://Tiny Wonder RPG Icons Pack FREE/free preview.png" id="1_n2gvs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o1sbl"]
+size = Vector2(14, 11)
+
+[node name="ferro" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_o1sbl")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_n2gvs")
+hframes = 5
+vframes = 4
+frame = 5

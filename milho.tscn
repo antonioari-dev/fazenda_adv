@@ -1,0 +1,73 @@
+[gd_scene load_steps=11 format=3 uid="uid://brdgjw281pn7l"]
+
+[ext_resource type="Script" path="res://milho.gd" id="1_jcgw6"]
+[ext_resource type="Texture2D" uid="uid://c4ts8ruijqrru" path="res://Crop_Spritesheet.png" id="1_uw33o"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qbuti"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(80, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7qv7"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(64, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a7kn8"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(48, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_um7iq"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(32, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3c3ei"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(16, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xvyl4"]
+atlas = ExtResource("1_uw33o")
+region = Rect2(0, 144, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rnt65"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qbuti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7qv7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a7kn8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_um7iq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3c3ei")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xvyl4")
+}],
+"loop": false,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bjb5c"]
+size = Vector2(10, 12)
+
+[node name="milho" type="Area2D"]
+z_index = 1
+script = ExtResource("1_jcgw6")
+
+[node name="milho" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_rnt65")
+frame = 5
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_bjb5c")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

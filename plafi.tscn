@@ -1,0 +1,175 @@
+[gd_scene load_steps=24 format=3 uid="uid://cow4scokfb6uw"]
+
+[ext_resource type="Texture2D" uid="uid://c8icdsvn6nfs7" path="res://Tiny Wonder Forest 1.0/characters/mushrooms/brown mushroom sheet.png" id="1_frkxi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xbxxp"]
+radius = 20.025
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1gxs8"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxqj0"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(16, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yau2a"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(32, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldlux"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(48, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yhru3"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(64, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2jjxl"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(80, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0jy58"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(96, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14p3k"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10544"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_403k1"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nfeh"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5aom7"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rvi7l"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(80, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ityq"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(96, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01xos"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfwqe"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ucjh8"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nk1yx"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5u53x"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3gulm"]
+atlas = ExtResource("1_frkxi")
+region = Rect2(80, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_agabh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1gxs8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hxqj0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yau2a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldlux")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yhru3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2jjxl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0jy58")
+}],
+"loop": true,
+"name": &"andando_L",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14p3k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10544")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_403k1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nfeh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5aom7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rvi7l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ityq")
+}],
+"loop": true,
+"name": &"andando_R",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_01xos")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfwqe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ucjh8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nk1yx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5u53x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3gulm")
+}],
+"loop": true,
+"name": &"parado",
+"speed": 5.0
+}]
+
+[node name="Plafi" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_xbxxp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CollisionShape2D"]
+sprite_frames = SubResource("SpriteFrames_agabh")
+animation = &"andando_L"
+autoplay = "parado"
+frame_progress = 0.458089

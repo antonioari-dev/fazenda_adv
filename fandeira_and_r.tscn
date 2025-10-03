@@ -1,0 +1,81 @@
+[gd_scene load_steps=12 format=3 uid="uid://cmh0ft8slqxdr"]
+
+[ext_resource type="Texture2D" uid="uid://wgb0vx8er4it" path="res://Tiny Wonder Forest 1.0/characters/main character old/walk and idle.png" id="1_ws28w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nffa0"]
+size = Vector2(15.5907, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vh80k"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(0, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pvkl2"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(24, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axcka"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(48, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oqw8y"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(72, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nxa5m"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(96, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k0vmv"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(120, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_du4cs"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(144, 48, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dv0jw"]
+atlas = ExtResource("1_ws28w")
+region = Rect2(168, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_p4arj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vh80k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pvkl2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axcka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oqw8y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nxa5m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k0vmv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_du4cs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dv0jw")
+}],
+"loop": true,
+"name": &"andando_rigth",
+"speed": 5.0
+}]
+
+[node name="Fandeira_and_R" type="CharacterBody2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1.06881, 0)
+shape = SubResource("RectangleShape2D_nffa0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_p4arj")
+animation = &"andando_rigth"
+frame_progress = 0.048677

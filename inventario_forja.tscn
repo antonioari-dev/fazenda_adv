@@ -1,0 +1,113 @@
+[gd_scene load_steps=4 format=3 uid="uid://twfdomqi6ww1"]
+
+[ext_resource type="Texture2D" uid="uid://drjh5t3nb6cd8" path="res://Tiny Wonder RPG Icons Pack FREE/inventario_forja.png" id="1_ewhnd"]
+[ext_resource type="Texture2D" uid="uid://bbjrs8s1fgot6" path="res://Tiny Wonder RPG Icons Pack FREE/free preview.png" id="2_pahhj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hghi"]
+
+[node name="inventario_forja" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_7hghi")
+
+[node name="lista" type="Sprite2D" parent="."]
+texture = ExtResource("1_ewhnd")
+
+[node name="Label" type="Label" parent="lista"]
+offset_left = -19.0
+offset_top = 8.0
+offset_right = 23.0
+offset_bottom = 20.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 3
+
+[node name="rocha" type="Sprite2D" parent="lista"]
+position = Vector2(-18.0611, -20.1314)
+scale = Vector2(0.284618, 0.248807)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 10
+
+[node name="Label" type="Label" parent="lista/rocha"]
+offset_left = 10.4456
+offset_top = -11.9491
+offset_right = 50.4456
+offset_bottom = 11.0509
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "3 + "
+
+[node name="madeira" type="Sprite2D" parent="lista"]
+position = Vector2(-5.35143, -20.0571)
+scale = Vector2(0.284618, 0.248807)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 11
+
+[node name="Label" type="Label" parent="lista/madeira"]
+offset_left = 10.1845
+offset_top = -11.9491
+offset_right = 50.1845
+offset_bottom = 11.0509
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+text = "5 ="
+
+[node name="ferro" type="Sprite2D" parent="lista"]
+position = Vector2(18.3584, -20.3915)
+scale = Vector2(0.414687, 0.346359)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 5
+
+[node name="ferro2" type="Sprite2D" parent="lista"]
+position = Vector2(-17.9811, -9.93269)
+scale = Vector2(0.256746, 0.242271)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 5
+
+[node name="Label" type="Label" parent="lista/ferro2"]
+offset_left = 8.0
+offset_top = -10.0
+offset_right = 42.0
+offset_bottom = 13.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 14
+text = "10 +"
+
+[node name="madeira2" type="Sprite2D" parent="lista"]
+position = Vector2(-5.40523, -9.70853)
+scale = Vector2(0.31249, 0.261001)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 11
+
+[node name="Label" type="Label" parent="lista/madeira2"]
+offset_left = 8.4238
+offset_top = -12.0296
+offset_right = 42.4238
+offset_bottom = 10.9704
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "5 ="
+
+[node name="Label2" type="Label" parent="lista/madeira2"]
+offset_left = -55.1195
+offset_top = 84.2068
+offset_right = 98.8805
+offset_bottom = 115.207
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "inventario para forja "
+
+[node name="madeira3" type="Sprite2D" parent="lista"]
+position = Vector2(17.8367, -9.37745)
+scale = Vector2(0.31249, 0.261001)
+texture = ExtResource("2_pahhj")
+hframes = 5
+vframes = 4
+frame = 2

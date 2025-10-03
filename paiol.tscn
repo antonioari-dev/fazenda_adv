@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpxbej6qtn11n"]
+
+[ext_resource type="Texture2D" uid="uid://ddqgpyqc32uhj" path="res://inventario_plantas.png" id="1_4actm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jd15v"]
+
+[node name="paiol" type="Area2D"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_jd15v")
+
+[node name="InventarioPlantas" type="Sprite2D" parent="."]
+position = Vector2(8.00003, 7.99998)
+scale = Vector2(2.34131, 1.96146)
+texture = ExtResource("1_4actm")
